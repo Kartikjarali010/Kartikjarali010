@@ -2,7 +2,7 @@
 
 Engineering Intern @ **CRED**
 
-Passionate full-stack developer who thrives on transforming complex problems into elegant, scalable solutions. I specialise in building modern web and mobile applications with a focus on exceptional user experiences and clean architecture.
+Developer who thrives on transforming complex problems into elegant, scalable solutions. I specialise in building modern web and mobile applications with a focus on exceptional user experiences and clean architecture.
 
 From crafting pixel-perfect frontends with React and Flutter to architecting robust backends, I bring a holistic approach to development. Particularly excited about AI-powered solutions, microservices architecture, and creating applications that make a real impact.
 
